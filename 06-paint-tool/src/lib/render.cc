@@ -71,7 +71,6 @@ void WindowClass::drawCanvas() {
     const ImVec2 point = ImVec2(mousePos.x - canvasPos.x - borderThickness,
                                 mousePos.y - canvasPos.y - borderThickness);
     points.push_back(std::make_tuple(point, drawColor, drawSize));
-    std::cout << "here";
   }
 
   ImDrawList *drawList = ImGui::GetWindowDrawList();
