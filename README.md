@@ -34,3 +34,13 @@ Diff viewer built with imgui.
 Paint tool built with imgui.
 
 [paint-tool](06-paint-tool)
+
+### 7. Calendar with imgui
+Calendar built with imgui.
+
+[calendar](07-calendar)
+
+### 8. CSV editor with imgui
+CSV editor built with imgui.
+
+[csv-editor](08-csv-editor)
